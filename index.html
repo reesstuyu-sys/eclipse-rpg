@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>ECLIPSE — Beyond the Fallen World</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#141233;color:#eee8da;font-family:Georgia,serif;user-select:none;touch-action:none}
+canvas{display:block;touch-action:none}
+#hud{position:fixed;top:calc(12px + env(safe-area-inset-top));left:14px;pointer-events:none;text-shadow:0 1px 3px #000}
+#hp{width:180px;height:10px;border:1px solid #eee8da}#hp i{display:block;height:100%;width:100%;background:#ffb454}
+#stick{position:fixed;left:24px;bottom:32px;width:120px;height:120px;border-radius:50%;border:2px solid #8f6bff;touch-action:none}
+#knob{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:#8f6bffaa;pointer-events:none}
+#btns{position:fixed;right:18px;bottom:32px;display:grid;grid-template-columns:72px 72px;gap:10px}
+button{height:60px;border-radius:30px;border:2px solid #ffb454;background:#141233cc;color:#eee8da;font:inherit;touch-action:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<div id="hud"><div id="hp"><i></i></div><p id="msg">Loading…</p></div>
+<div id="stick"><div id="knob"></div></div>
+<div id="btns"><button data-a="jump">Jump</button><button data-a="dodge">Dodge</button><button data-a="sprint">Sprint</button><button data-a="attack">Attack</button></div>
+<script type="module" src="./src/main.js"></script></body></html>
